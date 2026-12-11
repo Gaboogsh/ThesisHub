@@ -1,0 +1,35 @@
+directory
+
+CreateTask.jsx
+frontend > pages > admin 
+
+ManageTasks.jsx
+frontend > pages > admin 
+
+SelectDropdown.jsx
+front end > src > components > inputs
+
+SelectUsers.jsx 
+front end > src > components > inputs
+
+TodoListInput.jsx 
+front end > src > components > inputs
+
+AddAttachmentsInput.jsx 
+front end > src > components > inputs
+
+Modal.jsx
+frontend > src > components
+
+AvatarGroup.jsx 
+frontend > src > components
+
+TaskStatusTabs.jsx
+frontend > src > components
+
+Progress.jsx
+frontend > src > components
+
+TaskCard.jsx
+Frontend > src > components > cards
+
